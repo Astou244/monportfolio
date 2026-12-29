@@ -117,6 +117,12 @@
           "url": "https://drive.google.com/file/d/1fJbG_S2F5WIS_epTJTAYFqEKPlImgCmC/view",
           "type": "drive",
           "description": ""
+        },
+        {
+          "titre": "Blog PilotAsso - Avril à septembre 2026",
+          "url": "https://pilotasso.com/blog",
+          "type": "autre",
+          "description": ""
         }
       ],
       "fichiers": []
