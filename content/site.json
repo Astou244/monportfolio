@@ -1,0 +1,97 @@
+{
+  "email": "ndeyeastouc.pro@gmail.com",
+  "telephone": "06 99 72 21 27",
+  "ville": "Montpellier",
+  "linkedin": "",
+  "instagram": "",
+  "cv": "/files/cv.pdf",
+  "photo": "/images/photo.webp",
+  "formation": [
+    {
+      "periode": "Depuis septembre 2026",
+      "titre": "Master 1 Communication Numérique des Organisations",
+      "lieu": "Université Paul-Valéry Montpellier 3"
+    },
+    {
+      "periode": "2024-2025",
+      "titre": "Licence professionnelle Marketing Digital",
+      "lieu": "ESMT, Dakar"
+    },
+    {
+      "periode": "2022-2024",
+      "titre": "DUP Développement Web et Mobile",
+      "lieu": "Université Cheikh Anta Diop (UCAD), Dakar"
+    }
+  ],
+  "experiences": [
+    {
+      "periode": "Avril à septembre 2026",
+      "titre": "Social Media Manager · Nootec Senegal / PilotAsso",
+      "texte": "Stratégie LinkedIn, plans de communication du lancement, contenus et reporting."
+    },
+    {
+      "periode": "Depuis août 2026",
+      "titre": "Community manager bénévole · Association Risce",
+      "texte": "Animation des pages Facebook et Instagram, création de contenus adaptés à chaque réseau."
+    },
+    {
+      "periode": "Septembre 2025 à mars 2026",
+      "titre": "Stagiaire consultante marketing digital · By Filling",
+      "texte": "Plans de communication, calendriers éditoriaux, emailings, articles, salon SIPEN."
+    },
+    {
+      "periode": "Juillet à novembre 2024",
+      "titre": "Assistante programmes digitaux · BEM",
+      "texte": "Tournage et montage de vidéos de cours, présentations pédagogiques."
+    },
+    {
+      "periode": "Août 2023 à janvier 2024",
+      "titre": "Stagiaire Social Media Manager · Jant Tech SARL",
+      "texte": "Animation de Facebook, Instagram et LinkedIn, mise à jour du site WordPress."
+    }
+  ],
+  "competences": [
+    {
+      "groupe": "Stratégie et communication",
+      "liste": [
+        "Stratégie éditoriale",
+        "Communication digitale",
+        "Community management",
+        "Inbound marketing",
+        "Veille et analyse",
+        "Gestion de projet"
+      ]
+    },
+    {
+      "groupe": "Marketing digital",
+      "liste": [
+        "SEO et SEA",
+        "Meta Ads",
+        "Google Ads",
+        "Emailing et newsletters",
+        "Analyse des performances",
+        "Calendriers éditoriaux"
+      ]
+    },
+    {
+      "groupe": "Création et design",
+      "liste": [
+        "Canva",
+        "Figma",
+        "Adobe",
+        "CapCut",
+        "Visuels et supports de communication"
+      ]
+    },
+    {
+      "groupe": "Web et digital",
+      "liste": [
+        "WordPress et Elementor",
+        "HTML, CSS, JavaScript",
+        "React",
+        "Notions d'UX/UI",
+        "Landing pages"
+      ]
+    }
+  ]
+}

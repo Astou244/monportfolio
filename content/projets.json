@@ -1,0 +1,365 @@
+{
+  "projets": [
+    {
+      "slug": "pilotasso",
+      "titre": "PilotAsso",
+      "sous_titre": "Stratégie social media et communication LinkedIn",
+      "organisation": "Nootec Senegal, éditeur de l'application PilotAsso",
+      "periode": "Avril à septembre 2026",
+      "role": "Social Media Manager, à distance",
+      "categories": [
+        "social",
+        "strat",
+        "mkt"
+      ],
+      "concept": false,
+      "en_avant": true,
+      "couleur": "#334FA3",
+      "illustration": "linkedin",
+      "image": "",
+      "mise_en_page": "a",
+      "chiffres": [
+        {
+          "valeur": "17 003",
+          "libelle": "impressions LinkedIn"
+        },
+        {
+          "valeur": "319",
+          "libelle": "réactions"
+        },
+        {
+          "valeur": "21",
+          "libelle": "republications"
+        }
+      ],
+      "note_chiffres": "Chiffres LinkedIn relevés d'avril à août 2026.",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "Nootec Senegal développe PilotAsso, une application. Ma mission : porter sa communication au moment de son lancement."
+        },
+        {
+          "titre": "Contexte et problématique",
+          "texte": "Une nouvelle application doit se faire connaître vite, auprès d'un public qui ne la connaît pas encore, avec des moyens limités."
+        },
+        {
+          "titre": "Objectifs",
+          "texte": "Faire connaître l'application sur LinkedIn, créer un rendez-vous régulier avec la communauté, et recueillir des retours pour améliorer l'outil."
+        },
+        {
+          "titre": "Public cible",
+          "texte": "Les futurs utilisateurs de l'application et la communauté professionnelle sur LinkedIn."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Élaboration de la stratégie LinkedIn et des plans de communication du lancement. Réalisation des calendriers éditoriaux, des visuels, des légendes, des articles de blog et des newsletters. Veille concurrentielle et reporting mensuel. Amélioration des parcours utilisateurs à partir des retours des testeurs."
+        },
+        {
+          "titre": "Démarche",
+          "texte": "Partir des objectifs du lancement, fixer un calendrier éditorial, produire et publier régulièrement, puis lire les chiffres chaque mois pour ajuster les formats."
+        },
+        {
+          "titre": "Outils",
+          "texte": "LinkedIn, outils de création graphique, newsletter, tableaux de reporting."
+        },
+        {
+          "titre": "Ce que j'ai appris",
+          "texte": "Un lancement se joue sur la régularité. Les chiffres et les retours des utilisateurs disent quoi garder et quoi changer."
+        }
+      ],
+      "galerie": []
+    },
+    {
+      "slug": "bem",
+      "titre": "Des cours en vidéo",
+      "sous_titre": "Tournage, montage et supports pédagogiques",
+      "organisation": "BEM, école de management",
+      "periode": "Juillet à novembre 2024",
+      "role": "Assistante programmes digitaux",
+      "categories": [
+        "graph",
+        "perso"
+      ],
+      "concept": false,
+      "en_avant": false,
+      "couleur": "#7a3555",
+      "illustration": "video",
+      "image": "",
+      "mise_en_page": "b",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "La BEM mettait ses cours en ligne sur Moodle."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Tournage et montage de vidéos de cours, conception de présentations pédagogiques."
+        },
+        {
+          "titre": "Ce que j'ai appris",
+          "texte": "Rendre un contenu clair et facile à suivre, en vidéo comme en supports."
+        }
+      ],
+      "galerie": []
+    },
+    {
+      "slug": "ecoboussole",
+      "titre": "Prenez le cap ! Campagne EcoBoussole",
+      "sous_titre": "Concept : une campagne complète pour lancer un outil d’autodiagnostic auprès des pros du tourisme",
+      "organisation": "Projet personnel",
+      "periode": "Décembre 2026",
+      "role": "Conception de A à Z : stratégie, messages, identité visuelle et 17 supports",
+      "categories": [
+        "perso",
+        "strat",
+        "graph"
+      ],
+      "concept": true,
+      "en_avant": true,
+      "couleur": "#334FA3",
+      "illustration": "compass",
+      "image": "images/projets/ecoboussole/carte.webp",
+      "mise_en_page": "a",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Contexte",
+          "texte": "L’EcoBoussole est un autodiagnostic en ligne gratuit qui aide les professionnels du tourisme à faire le point sur leurs pratiques durables. J’ai imaginé comment le lancer en Occitanie auprès des hébergeurs, restaurateurs, sites de visite et offices de tourisme."
+        },
+        {
+          "titre": "Le défi",
+          "texte": "Donner envie de faire un diagnostic à des pros qui manquent de temps, et lever la crainte d’un « label » ou d’un examen."
+        },
+        {
+          "titre": "Ma démarche",
+          "texte": "Objectifs, cibles, plateforme de messages, concept créatif « Prenez le cap ! », identité visuelle, calendrier sur 12 semaines, kit relais pour les offices de tourisme et indicateurs de suivi."
+        },
+        {
+          "titre": "Ce que ça montre",
+          "texte": "Construire une campagne de A à Z, du message à chaque support, imprimé comme numérique. Projet personnel, non officiel."
+        }
+      ],
+      "galeries": [
+        {
+          "titre": "Supports imprimés",
+          "images": [
+            {
+              "image": "images/projets/ecoboussole/main.webp",
+              "legende": "Affiche A3"
+            },
+            {
+              "image": "images/projets/ecoboussole/flyer-recto.webp",
+              "legende": "Flyer A5, recto"
+            },
+            {
+              "image": "images/projets/ecoboussole/flyer-verso.webp",
+              "legende": "Flyer A5, verso"
+            },
+            {
+              "image": "images/projets/ecoboussole/rollup.webp",
+              "legende": "Roll-up pour les salons"
+            }
+          ]
+        },
+        {
+          "titre": "Livret de prise en main",
+          "images": [
+            {
+              "image": "images/projets/ecoboussole/livret-1.webp",
+              "legende": "Livret, couverture"
+            },
+            {
+              "image": "images/projets/ecoboussole/livret-2.webp",
+              "legende": "Livret, page 2"
+            },
+            {
+              "image": "images/projets/ecoboussole/livret-3.webp",
+              "legende": "Livret, page 3 : le diagnostic en 5 étapes"
+            },
+            {
+              "image": "images/projets/ecoboussole/livret-4.webp",
+              "legende": "Livret, dos et FAQ"
+            },
+            {
+              "image": "images/projets/ecoboussole/infographie.webp",
+              "legende": "Visuel synthétique : fonctionnalités et bénéfices"
+            }
+          ]
+        },
+        {
+          "titre": "Réseaux sociaux",
+          "images": [
+            {
+              "image": "images/projets/ecoboussole/carrousel-1.webp",
+              "legende": "Carrousel LinkedIn, 1/4"
+            },
+            {
+              "image": "images/projets/ecoboussole/carrousel-2.webp",
+              "legende": "Carrousel LinkedIn, 2/4"
+            },
+            {
+              "image": "images/projets/ecoboussole/carrousel-3.webp",
+              "legende": "Carrousel LinkedIn, 3/4 (données fictives)"
+            },
+            {
+              "image": "images/projets/ecoboussole/carrousel-4.webp",
+              "legende": "Carrousel LinkedIn, 4/4"
+            },
+            {
+              "image": "images/projets/ecoboussole/post-temoignage.webp",
+              "legende": "Modèle de post « Ils ont pris le cap »"
+            },
+            {
+              "image": "images/projets/ecoboussole/story-webinaire.webp",
+              "legende": "Story d’invitation au webinaire"
+            }
+          ]
+        },
+        {
+          "titre": "E-mail",
+          "images": [
+            {
+              "image": "images/projets/ecoboussole/newsletter.webp",
+              "legende": "Newsletter des professionnels"
+            },
+            {
+              "image": "images/projets/ecoboussole/signature.webp",
+              "legende": "Bannière de signature e-mail"
+            }
+          ]
+        }
+      ],
+      "galerie": [],
+      "videos": [],
+      "liens": [],
+      "fichiers": []
+    },
+    {
+      "slug": "jant-tech",
+      "titre": "Jant Tech",
+      "sous_titre": "Communication digitale et création de contenus",
+      "organisation": "Jant Tech SARL, entreprise du numérique",
+      "periode": "Août 2023 à janvier 2024",
+      "role": "Stagiaire Social Media Manager",
+      "categories": [
+        "social",
+        "web"
+      ],
+      "concept": false,
+      "en_avant": false,
+      "couleur": "#F16B45",
+      "illustration": "social",
+      "image": "",
+      "mise_en_page": "b",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "Jant Tech est une entreprise du numérique. Elle avait besoin d'une présence régulière sur ses réseaux sociaux et d'un site à jour."
+        },
+        {
+          "titre": "Objectifs",
+          "texte": "Animer les réseaux de l'entreprise et garder son site WordPress à jour."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Animation des réseaux sociaux Facebook, Instagram et LinkedIn. Veille et mise à jour du site WordPress."
+        },
+        {
+          "titre": "Outils",
+          "texte": "Facebook, Instagram, LinkedIn, WordPress."
+        },
+        {
+          "titre": "Ce que j'ai appris",
+          "texte": "Mes bases en community management, et le lien entre réseaux sociaux et site web."
+        }
+      ],
+      "galerie": []
+    },
+    {
+      "slug": "by-filling",
+      "titre": "By Filling",
+      "sous_titre": "Missions de conseil en marketing digital",
+      "organisation": "By Filling, agence d'inbound marketing",
+      "periode": "Septembre 2025 à mars 2026",
+      "role": "Stagiaire consultante marketing digital",
+      "categories": [
+        "mkt",
+        "strat"
+      ],
+      "concept": false,
+      "en_avant": true,
+      "couleur": "#642B42",
+      "illustration": "agency",
+      "image": "",
+      "mise_en_page": "c",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "By Filling est une agence d'inbound marketing qui accompagne plusieurs clients."
+        },
+        {
+          "titre": "Contexte et problématique",
+          "texte": "Chaque client a ses objectifs, ses publics et son identité : il faut tenir plusieurs calendriers en parallèle sans perdre en qualité."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Déploiement de plans de communication et de calendriers éditoriaux pour plusieurs clients. Rédaction d'emailings, d'articles de blog, de publications pour les réseaux sociaux et de rapports. Pour l'événement SIPEN : grille éditoriale, appui à l'organisation et au stand, couverture photo et vidéo."
+        },
+        {
+          "titre": "Démarche",
+          "texte": "Comprendre chaque client, adapter le ton et les formats, planifier, puis rendre compte dans des rapports."
+        },
+        {
+          "titre": "Outils",
+          "texte": "Outils d'emailing, de rédaction web et de création graphique, réseaux sociaux."
+        },
+        {
+          "titre": "Ce que j'ai appris",
+          "texte": "S'organiser entre plusieurs dossiers, adapter un message à chaque public, et préparer un événement sur le terrain."
+        }
+      ],
+      "galerie": []
+    },
+    {
+      "slug": "risce",
+      "titre": "Risce",
+      "sous_titre": "Community management bénévole",
+      "organisation": "Association Risce",
+      "periode": "Depuis août 2026",
+      "role": "Community Manager bénévole",
+      "categories": [
+        "social"
+      ],
+      "concept": false,
+      "en_avant": false,
+      "couleur": "#334FA3",
+      "illustration": "heart",
+      "image": "",
+      "mise_en_page": "b",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "L'association Risce a besoin d'une présence régulière sur les réseaux sociaux."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Gestion et animation des pages Facebook et Instagram, création de contenus (visuels, publications, légendes) adaptés à chaque réseau."
+        },
+        {
+          "titre": "Ce que ça montre",
+          "texte": "Animer une communauté et valoriser des initiatives, en parallèle de mes études."
+        }
+      ],
+      "galerie": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "articles": [
+    {
+      "titre": "Pourquoi j'ouvre ce blog",
+      "slug": "pourquoi-ce-blog",
+      "date": "2026-12-17",
+      "categorie": "Coulisses",
+      "resume": "Un carnet pour partager ce que j'apprends en communication : campagnes, méthodes et outils.",
+      "image": "",
+      "publie": false,
+      "corps": "Brouillon à réécrire avec vos mots.\n\n## Ce que vous trouverez ici\n\n- Des campagnes qui m'ont marquée, et pourquoi.\n- Des méthodes que j'utilise : calendrier éditorial, reporting, veille.\n- Des outils testés, avec leurs points forts et leurs limites.\n\n> Écrire, c'est aussi une façon d'apprendre.\n\nPassez la case « Publié » sur oui quand l'article est prêt."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+# Configuration de l'espace d'administration (Sveltia CMS)
+# Dépôt GitHub : Astou244/monportfolio
+backend:
+  name: github
+  repo: Astou244/monportfolio
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+
+collections:
+  - name: projets
+    label: Projets
+    files:
+      - name: liste
+        label: Mes projets
+        file: content/projets.json
+        fields:
+          - name: projets
+            label: Projets
+            label_singular: Projet
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: titre, label: Titre du projet, widget: string }
+              - { name: slug, label: "Adresse de la page (minuscules et tirets, ex. nafa-invest)", widget: string, pattern: ['^[a-z0-9-]+$', "Uniquement des minuscules, des chiffres et des tirets"] }
+              - { name: sous_titre, label: Phrase de présentation, widget: string }
+              - { name: organisation, label: Organisation ou client, widget: string }
+              - { name: periode, label: Période, widget: string, required: false }
+              - { name: role, label: Mon rôle exact, widget: string }
+              - name: categories
+                label: Catégories
+                widget: select
+                multiple: true
+                options:
+                  - { label: Communication et stratégie, value: strat }
+                  - { label: Social Media Management, value: social }
+                  - { label: Création graphique, value: graph }
+                  - { label: Marketing digital, value: mkt }
+                  - { label: Web et expériences digitales, value: web }
+                  - { label: Projets personnels et universitaires, value: perso }
+              - { name: concept, label: "Projet concept (projet personnel, sans client)", widget: boolean, default: false }
+              - { name: en_avant, label: Grande carte sur la page d'accueil, widget: boolean, default: false }
+              - name: couleur
+                label: Couleur de la carte
+                widget: select
+                default: "#642B42"
+                options:
+                  - { label: Prune, value: "#642B42" }
+                  - { label: Orange corail, value: "#F16B45" }
+                  - { label: Vert citron, value: "#B7D64B" }
+                  - { label: Bleu cobalt, value: "#334FA3" }
+                  - { label: Prune clair, value: "#7a3555" }
+                  - { label: Encre, value: "#2b1420" }
+              - { name: image, label: "Image principale (sinon une illustration est utilisée)", widget: image, required: false }
+              - name: illustration
+                label: Illustration si pas d'image
+                widget: select
+                default: social
+                options:
+                  - { label: Téléphone LinkedIn, value: linkedin }
+                  - { label: Posts réseaux sociaux, value: social }
+                  - { label: Calendrier éditorial, value: agency }
+                  - { label: Ordinateur et graphique, value: nafa }
+                  - { label: Route et panneau, value: road }
+                  - { label: Vidéo, value: video }
+                  - { label: Cœur, value: heart }
+                  - { label: Boussole, value: compass }
+                  - { label: Affiche, value: poster }
+              - name: mise_en_page
+                label: Mise en page de la fiche
+                widget: select
+                default: a
+                options:
+                  - { label: "A : en-tête coloré, deux colonnes", value: a }
+                  - { label: "B : blocs alternés", value: b }
+                  - { label: "C : éditorial, une colonne", value: c }
+              - name: chiffres
+                label: Chiffres clés (seulement des chiffres que vous pouvez justifier)
+                label_singular: Chiffre
+                widget: list
+                required: false
+                fields:
+                  - { name: valeur, label: Valeur, widget: string }
+                  - { name: libelle, label: Légende, widget: string }
+              - { name: note_chiffres, label: "Source ou période des chiffres", widget: string, required: false }
+              - name: sections
+                label: Sections de la fiche
+                label_singular: Section
+                widget: list
+                summary: "{{fields.titre}}"
+                fields:
+                  - { name: titre, label: "Titre (ex. Contexte, Ma mission, Outils)", widget: string }
+                  - { name: texte, label: Texte, widget: text }
+              - name: galeries
+                label: "Galeries d'images (une par thème, ex. Posts LinkedIn, Affiches, Salon SIPEN)"
+                label_singular: Galerie
+                widget: list
+                required: false
+                summary: "{{fields.titre}}"
+                fields:
+                  - { name: titre, label: Titre de la galerie, widget: string, required: false }
+                  - name: images
+                    label: Images
+                    label_singular: Image
+                    widget: list
+                    fields:
+                      - { name: image, label: Image, widget: image }
+                      - { name: legende, label: Légende, widget: string, required: false }
+              - name: galerie
+                label: "Images sans galerie (ancien champ, facultatif)"
+                label_singular: Image
+                widget: list
+                required: false
+                fields:
+                  - { name: image, label: Image, widget: image }
+                  - { name: legende, label: Légende, widget: string, required: false }
+              - name: videos
+                label: "Vidéos (lien YouTube, Vimeo ou Google Drive : la vidéo s'affiche dans la page)"
+                label_singular: Vidéo
+                widget: list
+                required: false
+                summary: "{{fields.titre}}"
+                fields:
+                  - { name: titre, label: Titre, widget: string, required: false }
+                  - { name: url, label: "Lien de la vidéo (https://…)", widget: string, pattern: ['^https://', "Le lien doit commencer par https://"] }
+              - name: liens
+                label: "Liens (posts, dossier Drive, site, article…)"
+                label_singular: Lien
+                widget: list
+                required: false
+                summary: "{{fields.titre}}"
+                fields:
+                  - { name: titre, label: "Titre du lien (ex. Post de lancement)", widget: string }
+                  - { name: url, label: "Adresse (https://…)", widget: string, pattern: ['^https://', "Le lien doit commencer par https://"] }
+                  - name: type
+                    label: Type
+                    widget: select
+                    default: autre
+                    options:
+                      - { label: Post LinkedIn, value: linkedin }
+                      - { label: Post Instagram, value: instagram }
+                      - { label: Post Facebook, value: facebook }
+                      - { label: Vidéo TikTok, value: tiktok }
+                      - { label: Dossier ou fichier Google Drive, value: drive }
+                      - { label: Vidéo, value: video }
+                      - { label: Site web, value: site }
+                      - { label: Document, value: document }
+                      - { label: Autre, value: autre }
+                  - { name: description, label: Petite description, widget: string, required: false }
+              - name: fichiers
+                label: "Documents à télécharger (PDF : plaquette, dossier, présentation…)"
+                label_singular: Document
+                widget: list
+                required: false
+                summary: "{{fields.titre}}"
+                fields:
+                  - { name: titre, label: Titre, widget: string }
+                  - { name: fichier, label: Fichier, widget: file }
+                  - { name: description, label: Petite description, widget: string, required: false }
+
+  - name: blog
+    label: Blog
+    files:
+      - name: articles
+        label: Mes articles
+        file: content/blog.json
+        fields:
+          - name: articles
+            label: Articles
+            label_singular: Article
+            widget: list
+            summary: "{{fields.titre}} ({{fields.date}})"
+            fields:
+              - { name: titre, label: Titre, widget: string }
+              - { name: slug, label: "Adresse de la page (minuscules et tirets, ex. ma-campagne-preferee)", widget: string, pattern: ['^[a-z0-9-]+$', "Uniquement des minuscules, des chiffres et des tirets"] }
+              - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+              - { name: categorie, label: "Catégorie (ex. Campagnes, Méthodes, Outils)", widget: string, required: false }
+              - { name: resume, label: Résumé (affiché sur la carte), widget: text }
+              - { name: image, label: Image de couverture, widget: image, required: false }
+              - { name: corps, label: Article, widget: markdown }
+              - { name: publie, label: "Publié (décochez pour garder en brouillon)", widget: boolean, default: true }
+
+  - name: infos
+    label: Mes informations
+    files:
+      - name: site
+        label: Profil, parcours et compétences
+        file: content/site.json
+        fields:
+          - { name: email, label: E-mail, widget: string }
+          - { name: telephone, label: Téléphone, widget: string, required: false }
+          - { name: ville, label: Ville, widget: string, required: false }
+          - { name: linkedin, label: "Lien LinkedIn (https://…)", widget: string, required: false }
+          - { name: instagram, label: "Lien Instagram (https://…)", widget: string, required: false }
+          - { name: photo, label: Photo détourée (PNG ou WebP sans fond), widget: image }
+          - { name: cv, label: "CV en PDF (déposez la nouvelle version ici, puis Save)", widget: file }
+          - name: formation
+            label: Formation
+            label_singular: Diplôme
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: periode, label: Période, widget: string }
+              - { name: titre, label: Diplôme, widget: string }
+              - { name: lieu, label: Établissement, widget: string }
+          - name: experiences
+            label: Expériences
+            label_singular: Expérience
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: periode, label: Période, widget: string }
+              - { name: titre, label: "Poste · entreprise", widget: string }
+              - { name: texte, label: Description courte, widget: string }
+          - name: competences
+            label: Compétences
+            label_singular: Groupe
+            widget: list
+            summary: "{{fields.groupe}}"
+            fields:
+              - { name: groupe, label: Nom du groupe, widget: string }
+              - { name: liste, label: Compétences, widget: list }
