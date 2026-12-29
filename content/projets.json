@@ -113,7 +113,7 @@
           "description": ""
         },
         {
-          "titre": "Visuels créés pours post Pilot Asso",
+          "titre": "Tous les visuels - PilotAsso",
           "url": "https://drive.google.com/file/d/1fJbG_S2F5WIS_epTJTAYFqEKPlImgCmC/view",
           "type": "drive",
           "description": ""
@@ -125,53 +125,6 @@
           "description": ""
         }
       ],
-      "fichiers": []
-    },
-    {
-      "titre": "Jant Tech",
-      "slug": "jant-tech",
-      "sous_titre": "Communication digitale et création de contenus",
-      "organisation": "Jant Tech SARL, entreprise du numérique",
-      "periode": "Août 2023 à janvier 2024",
-      "role": "Stagiaire Social Media Manager",
-      "categories": [
-        "social",
-        "web"
-      ],
-      "concept": false,
-      "en_avant": false,
-      "couleur": "#F16B45",
-      "image": "",
-      "illustration": "social",
-      "mise_en_page": "b",
-      "chiffres": [],
-      "note_chiffres": "",
-      "sections": [
-        {
-          "titre": "Le projet",
-          "texte": "Jant Tech est une entreprise du numérique. Elle avait besoin d'une présence régulière sur ses réseaux sociaux et d'un site à jour."
-        },
-        {
-          "titre": "Objectifs",
-          "texte": "Animer les réseaux de l'entreprise et garder son site WordPress à jour."
-        },
-        {
-          "titre": "Ma mission",
-          "texte": "Animation des réseaux sociaux Facebook, Instagram et LinkedIn. Veille et mise à jour du site WordPress."
-        },
-        {
-          "titre": "Outils",
-          "texte": "Facebook, Instagram, LinkedIn, WordPress."
-        },
-        {
-          "titre": "Ce que j'ai appris",
-          "texte": "Mes bases en community management, et le lien entre réseaux sociaux et site web."
-        }
-      ],
-      "galeries": [],
-      "galerie": [],
-      "videos": [],
-      "liens": [],
       "fichiers": []
     },
     {
@@ -217,6 +170,53 @@
         {
           "titre": "Ce que j'ai appris",
           "texte": "S'organiser entre plusieurs dossiers, adapter un message à chaque public, et préparer un événement sur le terrain."
+        }
+      ],
+      "galeries": [],
+      "galerie": [],
+      "videos": [],
+      "liens": [],
+      "fichiers": []
+    },
+    {
+      "titre": "Jant Tech",
+      "slug": "jant-tech",
+      "sous_titre": "Communication digitale et création de contenus",
+      "organisation": "Jant Tech SARL, entreprise du numérique",
+      "periode": "Août 2023 à janvier 2024",
+      "role": "Stagiaire Social Media Manager",
+      "categories": [
+        "social",
+        "web"
+      ],
+      "concept": false,
+      "en_avant": false,
+      "couleur": "#F16B45",
+      "image": "",
+      "illustration": "social",
+      "mise_en_page": "b",
+      "chiffres": [],
+      "note_chiffres": "",
+      "sections": [
+        {
+          "titre": "Le projet",
+          "texte": "Jant Tech est une entreprise du numérique. Elle avait besoin d'une présence régulière sur ses réseaux sociaux et d'un site à jour."
+        },
+        {
+          "titre": "Objectifs",
+          "texte": "Animer les réseaux de l'entreprise et garder son site WordPress à jour."
+        },
+        {
+          "titre": "Ma mission",
+          "texte": "Animation des réseaux sociaux Facebook, Instagram et LinkedIn. Veille et mise à jour du site WordPress."
+        },
+        {
+          "titre": "Outils",
+          "texte": "Facebook, Instagram, LinkedIn, WordPress."
+        },
+        {
+          "titre": "Ce que j'ai appris",
+          "texte": "Mes bases en community management, et le lien entre réseaux sociaux et site web."
         }
       ],
       "galeries": [],
