@@ -105,7 +105,20 @@
       ],
       "galerie": [],
       "videos": [],
-      "liens": [],
+      "liens": [
+        {
+          "titre": "Page Linkedin Pilot Asso",
+          "url": "https://www.linkedin.com/company/pilotasso/posts/?viewAsMember=true",
+          "type": "autre",
+          "description": ""
+        },
+        {
+          "titre": "Visuels créés pours post Pilot Asso",
+          "url": "https://drive.google.com/file/d/1fJbG_S2F5WIS_epTJTAYFqEKPlImgCmC/view",
+          "type": "drive",
+          "description": ""
+        }
+      ],
       "fichiers": []
     },
     {
